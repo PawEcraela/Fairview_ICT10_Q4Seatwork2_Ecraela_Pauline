@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+  <title>Classmate System</title>
+  <style>
+    body { font-family: sans-serif; background-color: #f0f2f5; color: #333; display: flex; flex-direction: column; align-items: center; padding: 20px; }
+    .card { background: white; padding: 25px; border-radius: 12px; width: 450px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    h2 { color: hwb(0 0% 100%); margin-top: 0; }
+    select, button { width: 100%; padding: 12px; margin: 8px 0; border-radius: 6px; border: 1px solid #ddd; font-size: 16px; }
+    button { background: #d1c6bc; color: white; border: none; cursor: pointer; font-weight: bold; transition: 0.3s; }
+    button:hover { background: #e3e8ed; }
+    #output-list { margin-top: 20px; background: white; padding: 20px; border-radius: 12px; width: 450px; min-height: 50px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    .intro-text { padding: 8px 0; border-bottom: 1px solid #eee; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Add Classmate</h2>
+    <select id="input_name">
+      <option value="" disabled selected>Select Name</option> <!-- this is going to be a dropdown and it will look empty at first-->
+      <option value="Aurora">Aurora</option>
+      <option value="Audrey">Audrey</option>
+      <option value="Marley">Marley</option>
+      <option value="Zion">Zion</option>
+      <option value="Cyrenne">Cyrenne</option>
+    </select>
+    
+    <select id="input_section">
+      <option value="" disabled selected>Select Section</option>
+      <option value="Emerald">Emerald</option>
+      <option value="Ruby">Ruby</option>
+      <option value="Sapphire">Sapphire</option>
+      <option value="Topaz">Topaz</option>
+    </select>
+
+    <select id="input_subject">
+      <option value="" disabled selected>Select Subject</option>
+      <option value="English">English</option>
+      <option value="Math">Math</option>
+      <option value="Science">Science</option>
+      <option value="Social Studies">Social Studies</option>
+    </select>
+    
+    <button py-click="add_classmate_func">Add to List</button>
+  </div>
+
+  <div id="output-list">
+    <strong>Classmate List:</strong>
+    <div id="display-area"></div>
+  </div>
+
+  <script type="py" src="main.py"></script>
+</body>
+</html>
